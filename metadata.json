@@ -1,0 +1,6 @@
+{
+  "name": "JG Locação de Caçambas",
+  "description": "Locação de caçambas de entulho com entrega rápida, frota própria, descarte regularizado e atendimento direto pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
